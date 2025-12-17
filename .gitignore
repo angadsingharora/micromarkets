@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# env
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
